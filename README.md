@@ -45,7 +45,7 @@
 
 ## 🚀 Featured Projects
 
-### 📊 [Customer Segmentation & Churn Prediction](https://github.com/mohammed-ariff/)
+### [📊 Customer Segmentation & Churn Prediction](https://github.com/Mohammedariff1/Customer-Segmentation-Retention-Analysis)
 > *Python · Pandas · NumPy · Scikit-learn*
 
 Analyzed **7,000+ telecom customer records** to predict churn and identify high-value customer segments.
@@ -55,7 +55,7 @@ Analyzed **7,000+ telecom customer records** to predict churn and identify high-
 
 ---
 
-### 🤖 [AI Resume Screening System](https://github.com/mohammed-ariff/)
+### 🤖 [AI Resume Screening Project](https://github.com/Mohammedariff1/Resume-Screening)
 > *Python · Streamlit · Google Gemini API · PyMuPDF*
 
 An intelligent recruitment automation tool powered by **Google Gemini API**.
@@ -65,7 +65,7 @@ An intelligent recruitment automation tool powered by **Google Gemini API**.
 
 ---
 
-### 📈 [HR Analytics Dashboard](https://github.com/mohammed-ariff/)
+### 📈 [HR Analytics Dashboard](https://github.com/Mohammedariff1/Hr_Analytics_Dashboard)
 > *Power BI · DAX · Power Query · Excel*
 
 Interactive Power BI dashboard for workforce intelligence and retention strategy.
